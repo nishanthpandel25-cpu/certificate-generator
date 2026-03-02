@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --color-primary: #0f766e;
+  --color-secondary: #0369a1;
+  --color-accent: #14b8a6;
+  --color-success: #059669;
+  --color-danger: #dc2626;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #f0fdfa, #f8fafc 45%, #ecfeff);
+  background-size: 200% 200%;
+  animation: bgShift 16s ease infinite;
+  color: #0f172a;
+}
+
+html.theme-dark {
+  color-scheme: dark;
+}
+
+html.theme-dark body {
+  background: linear-gradient(135deg, #0b1220, #0f172a 45%, #111827);
+  color: #e2e8f0;
+}
+
+html.theme-dark .bg-white,
+html.theme-dark .bg-white\/85,
+html.theme-dark .bg-white\/95,
+html.theme-dark .bg-slate-50 {
+  background-color: rgba(15, 23, 42, 0.9) !important;
+}
+
+html.theme-dark .border-slate-100,
+html.theme-dark .border-slate-200,
+html.theme-dark .border-slate-300,
+html.theme-dark .border-white\/50 {
+  border-color: rgba(148, 163, 184, 0.25) !important;
+}
+
+html.theme-dark .text-slate-500,
+html.theme-dark .text-slate-600,
+html.theme-dark .text-slate-700,
+html.theme-dark .text-slate-800,
+html.theme-dark .text-slate-900 {
+  color: #e2e8f0 !important;
+}
+
+html.theme-dark .hover\:bg-slate-50:hover,
+html.theme-dark .hover\:bg-slate-100:hover {
+  background-color: rgba(51, 65, 85, 0.5) !important;
+}
+
+@keyframes bgShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
