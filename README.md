@@ -9,6 +9,7 @@ Full-stack certificate generation and verification platform using:
 - PDFKit for PDF certificates
 - QRCode for verification links
 - Nodemailer for certificate email delivery
+- nishanth
 
 ## Project Structure
 
